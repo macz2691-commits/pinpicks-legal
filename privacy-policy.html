@@ -3,59 +3,227 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Política de Privacidad - PinPicks</title>
+<title>Política de Privacidad / Privacy Policy - PinPicks</title>
 <style>
-  body { font-family: -apple-system, Segoe UI, Roboto, Arial, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #222; }
-  h1 { font-size: 26px; }
-  h2 { font-size: 19px; margin-top: 32px; }
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; max-width: 780px; margin: 36px auto; padding: 0 20px 48px; line-height: 1.65; color: #1f2937; background: #ffffff; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e5e7eb; background: #0f172a; }
+    .fecha, footer { color: #94a3b8; }
+    .lang-btn { background: #1e293b; color: #cbd5e1; border-color: #334155; }
+    .lang-btn.active { background: #10b981; color: #052e16; border-color: #10b981; }
+    .box { background: #1e293b; border-color: #334155; }
+    a { color: #34d399; }
+  }
+  header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; padding-bottom: 16px; border-bottom: 1px solid rgba(148,163,184,0.25); }
+  .brand { font-weight: 800; font-size: 20px; letter-spacing: -0.02em; }
+  .brand span { color: #10b981; }
+  .lang-switcher { display: flex; gap: 6px; }
+  .lang-btn { padding: 6px 12px; border-radius: 999px; border: 1px solid #d1d5db; background: #f9fafb; color: #374151; font-size: 13px; font-weight: 600; cursor: pointer; }
+  .lang-btn.active { background: #10b981; color: #ffffff; border-color: #10b981; }
+  h1 { font-size: 26px; margin: 0 0 6px; }
+  h2 { font-size: 18px; margin-top: 28px; }
   p, li { font-size: 15px; }
-  .fecha { color: #666; font-size: 13px; margin-bottom: 30px; }
+  .fecha { color: #6b7280; font-size: 13px; margin-bottom: 24px; }
+  .box { background: #f4f7f5; border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 18px; margin: 16px 0; }
+  [data-lang] { display: none; }
+  [data-lang].visible { display: block; }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid rgba(148,163,184,0.25); font-size: 13px; color: #6b7280; }
 </style>
 </head>
 <body>
 
-<h1>Política de Privacidad de PinPicks</h1>
-<p class="fecha">Última actualización: 28 de julio de 2026</p>
+<header>
+  <div class="brand">Pin<span>Picks</span></div>
+  <div class="lang-switcher" role="group" aria-label="Language">
+    <button class="lang-btn" data-set-lang="es" onclick="setLang('es')">ES</button>
+    <button class="lang-btn" data-set-lang="en" onclick="setLang('en')">EN</button>
+    <button class="lang-btn" data-set-lang="pt" onclick="setLang('pt')">PT</button>
+  </div>
+</header>
 
-<p>Esta Política de Privacidad describe cómo PinPicks ("la App", "nosotros") recolecta, usa y protege la información de las personas que usan la aplicación.</p>
+<main>
+  <!-- ESPAÑOL -->
+  <article data-lang="es" class="visible">
+    <h1>Política de Privacidad de PinPicks</h1>
+    <p class="fecha">Última actualización: diciembre de 2026</p>
 
-<h2>1. Información que recolectamos</h2>
-<ul>
-  <li><strong>Datos de cuenta:</strong> correo electrónico y contraseña (almacenada de forma cifrada) al registrarte, o tu correo y nombre si inicias sesión con Google.</li>
-  <li><strong>Preferencias del usuario:</strong> deporte favorito, equipo favorito, jugadores de tenis que sigues, y cómo conociste la app (recolectado de forma opcional durante el registro).</li>
-  <li><strong>Datos de uso:</strong> partidos marcados como favoritos, y las secciones que visitas dentro de la app.</li>
-  <li><strong>Información del dispositivo:</strong> un identificador para el envío de notificaciones push (si las activas).</li>
-</ul>
+    <p>Esta Política de Privacidad describe cómo PinPicks ("la App", "nosotros") recopila, utiliza y protege la información de las personas que utilizan nuestra aplicación móvil.</p>
 
-<h2>2. Cómo usamos tu información</h2>
-<ul>
-  <li>Para brindarte acceso a tu cuenta y sincronizar tus favoritos entre sesiones.</li>
-  <li>Para personalizar tu experiencia (por ejemplo, notificarte cuando juegue tu equipo o jugador favorito).</li>
-  <li>Para mostrar anuncios a través de Google AdMob (usuarios con plan gratuito).</li>
-  <li>Para mejorar la app con base en cómo se usa.</li>
-</ul>
+    <h2>1. Información que recopilamos</h2>
+    <ul>
+      <li><strong>Datos de cuenta:</strong> correo electrónico y contraseña (almacenada cifrada mediante hash, nunca en texto plano) al registrarte, o tu correo electrónico y un identificador único si inicias sesión con Google o Apple.</li>
+      <li><strong>Preferencias del usuario:</strong> idioma, deporte favorito, equipos/jugadores favoritos y el último deporte consultado para personalizar tu experiencia y avisos.</li>
+      <li><strong>Notificaciones push:</strong> si activas las notificaciones, guardamos un token de dispositivo de Firebase Cloud Messaging (FCM) / APNs para enviarte alertas relevantes.</li>
+      <li><strong>Suscripciones:</strong> si adquieres PinPicks Pro, la facturación y el estado de la suscripción se gestionan a través de Google Play o App Store y RevenueCat. Nunca accedemos ni almacenamos los datos de tu tarjeta de crédito.</li>
+      <li><strong>Datos de uso básicos:</strong> aperturas de la app y partidos consultados de forma agregada para mejorar el rendimiento del servicio.</li>
+      <li><strong>Publicidad:</strong> si usas el plan gratuito, mostramos anuncios mediante Google AdMob, que puede recopilar identificadores de dispositivo según sus propias políticas y tu configuración de privacidad/ATT.</li>
+    </ul>
 
-<h2>3. Con quién compartimos información</h2>
-<p>No vendemos tu información personal. Compartimos datos limitados únicamente con:</p>
-<ul>
-  <li><strong>Google (Firebase / AdMob / Google Sign-In):</strong> para autenticación y para mostrar anuncios.</li>
-  <li><strong>Proveedores de datos deportivos (ESPN, Pinnacle):</strong> solo se consultan datos públicos de partidos, no se les envía información tuya.</li>
-</ul>
+    <h2>2. Cómo usamos tu información</h2>
+    <ul>
+      <li>Para crear, verificar y mantener tu cuenta, iniciar sesión y recuperar tu contraseña.</li>
+      <li>Para sincronizar tus favoritos, preferencias y enviarte únicamente las notificaciones que hayas activado.</li>
+      <li>Para gestionar el acceso a funciones PinPicks Pro y mostrar anuncios en el plan gratuito.</li>
+      <li>Para mejorar la estabilidad y calidad del análisis deportivo. <strong>No vendemos tus datos personales a terceros.</strong></li>
+    </ul>
 
-<h2>4. Almacenamiento y seguridad</h2>
-<p>Tu contraseña se guarda cifrada (hash), nunca en texto plano. Los datos se almacenan en servidores de Railway. Tomamos medidas razonables para proteger tu información, aunque ningún sistema es 100% infalible.</p>
+    <h2>3. Terceros con los que compartimos información</h2>
+    <p>Compartimos datos limitados únicamente con proveedores necesarios para operar la app:</p>
+    <ul>
+      <li><strong>Google (Sign-In, AdMob, Firebase Cloud Messaging):</strong> autenticación, publicidad en plan gratuito y envío de notificaciones push.</li>
+      <li><strong>Apple (Sign in with Apple y APNs):</strong> autenticación y entrega de notificaciones en dispositivos iOS.</li>
+      <li><strong>RevenueCat y Google Play / App Store:</strong> gestión y procesamiento de suscripciones PinPicks Pro.</li>
+      <li><strong>Brevo:</strong> envío de correos transaccionales con códigos de verificación de cuenta y recuperación de contraseña.</li>
+      <li><strong>Proveedores de datos deportivos:</strong> solo consultamos estadísticas y resultados públicos; nunca les enviamos información tuya.</li>
+    </ul>
 
-<h2>5. Tus derechos</h2>
-<p>Puedes solicitar la eliminación de tu cuenta y tus datos en cualquier momento escribiendo a <strong>macz2691@gmail.com</strong>.</p>
+    <h2>4. Almacenamiento y seguridad</h2>
+    <p>Las contraseñas se almacenan cifradas (hash). Los datos se alojan en servidores seguros de Railway con comunicaciones cifradas HTTPS/TLS. Aplicamos medidas técnicas razonables para proteger tu información.</p>
 
-<h2>6. Menores de edad</h2>
-<p>PinPicks no está dirigida a menores de 18 años. No recolectamos intencionalmente información de menores.</p>
+    <h2>5. Tus derechos y eliminación de cuenta</h2>
+    <div class="box">
+      Puedes eliminar tu cuenta y todos tus datos asociados en cualquier momento directamente desde la app en <strong>Perfil &gt; Eliminar cuenta</strong> (eliminación inmediata), o solicitándolo mediante nuestra página de <a href="./eliminar-cuenta.html">Eliminación de cuenta</a> o escribiendo a <strong>pinpicks.recover@gmail.com</strong>.
+    </div>
 
-<h2>7. Cambios a esta política</h2>
-<p>Podemos actualizar esta política ocasionalmente. Los cambios se reflejarán en esta misma página con la fecha de actualización correspondiente.</p>
+    <h2>6. Menores de edad</h2>
+    <p>PinPicks es una herramienta informativa y de análisis estadístico deportivo que no está dirigida a menores de 18 años. No recopilamos intencionalmente datos personales de menores de esa edad.</p>
 
-<h2>8. Contacto</h2>
-<p>Si tienes preguntas sobre esta política, escríbenos a: <strong>macz2691@gmail.com</strong></p>
+    <h2>7. Cambios a esta política</h2>
+    <p>Podemos actualizar esta política ocasionalmente. Cualquier cambio se publicará en esta página con su nueva fecha de actualización.</p>
 
+    <h2>8. Contacto</h2>
+    <p>Si tienes preguntas sobre privacidad o protección de datos, escríbenos a: <strong>pinpicks.recover@gmail.com</strong></p>
+  </article>
+
+  <!-- ENGLISH -->
+  <article data-lang="en">
+    <h1>PinPicks Privacy Policy</h1>
+    <p class="fecha">Last updated: December 2026</p>
+
+    <p>This Privacy Policy describes how PinPicks ("the App", "we") collects, uses, and protects information from users of our mobile application.</p>
+
+    <h2>1. Information we collect</h2>
+    <ul>
+      <li><strong>Account data:</strong> email address and password (stored securely hashed, never in plain text) when registering, or your email address and a unique account identifier when signing in with Google or Apple.</li>
+      <li><strong>User preferences:</strong> language, favorite sports/teams/players, and last viewed sport to personalize your experience and alerts.</li>
+      <li><strong>Push notifications:</strong> if you enable notifications, we store a Firebase Cloud Messaging (FCM) / APNs device token to deliver relevant alerts.</li>
+      <li><strong>Subscriptions:</strong> if you subscribe to PinPicks Pro, billing and subscription status are managed through Google Play or the App Store and RevenueCat. We never access or store your credit card details.</li>
+      <li><strong>Basic usage data:</strong> app opens and matches viewed in aggregate form to improve service quality.</li>
+      <li><strong>Advertising:</strong> on the free plan, we display ads via Google AdMob, which may collect device identifiers according to its own policies and your privacy/ATT settings.</li>
+    </ul>
+
+    <h2>2. How we use your information</h2>
+    <ul>
+      <li>To create, verify, and maintain your account, sign you in, and help you reset your password.</li>
+      <li>To sync your favorites and preferences and send only the notifications you have enabled.</li>
+      <li>To manage PinPicks Pro access and display ads on the free tier.</li>
+      <li>To improve app reliability and sports analytics quality. <strong>We never sell your personal data to third parties.</strong></li>
+    </ul>
+
+    <h2>3. Third parties we share data with</h2>
+    <p>We share limited data solely with essential service providers:</p>
+    <ul>
+      <li><strong>Google (Sign-In, AdMob, Firebase Cloud Messaging):</strong> authentication, free-tier ads, and push notification delivery.</li>
+      <li><strong>Apple (Sign in with Apple and APNs):</strong> authentication and push delivery on iOS devices.</li>
+      <li><strong>RevenueCat &amp; Google Play / App Store:</strong> PinPicks Pro subscription management and billing.</li>
+      <li><strong>Brevo:</strong> transactional emails for 6-digit account verification and password recovery codes.</li>
+      <li><strong>Sports data providers:</strong> only public match statistics and scores are fetched; no personal user data is sent to them.</li>
+    </ul>
+
+    <h2>4. Storage and security</h2>
+    <p>Passwords are stored securely hashed. Data is hosted on secure Railway servers over encrypted HTTPS/TLS connections. We apply reasonable technical safeguards to protect your information.</p>
+
+    <h2>5. Your rights and account deletion</h2>
+    <div class="box">
+      You can permanently delete your account and all associated data at any time directly inside the app via <strong>Profile &gt; Delete account</strong> (immediate deletion), or by following the steps on our <a href="./eliminar-cuenta.html">Account Deletion</a> page or emailing <strong>pinpicks.recover@gmail.com</strong>.
+    </div>
+
+    <h2>6. Minors</h2>
+    <p>PinPicks is an informational sports statistical analysis tool and is not directed to individuals under 18 years of age. We do not knowingly collect personal data from anyone under 18.</p>
+
+    <h2>7. Changes to this policy</h2>
+    <p>We may update this policy from time to time. Updates will be posted on this page with a revised date.</p>
+
+    <h2>8. Contact</h2>
+    <p>For privacy questions or data requests, contact us at: <strong>pinpicks.recover@gmail.com</strong></p>
+  </article>
+
+  <!-- PORTUGUÊS -->
+  <article data-lang="pt">
+    <h1>Política de Privacidade do PinPicks</h1>
+    <p class="fecha">Última atualização: dezembro de 2026</p>
+
+    <p>Esta Política de Privacidade descreve como o PinPicks ("o App", "nós") coleta, utiliza e protege as informações das pessoas que utilizam nosso aplicativo móvel.</p>
+
+    <h2>1. Informações que coletamos</h2>
+    <ul>
+      <li><strong>Dados da conta:</strong> e-mail e senha (armazenada com hash criptográfico, nunca em texto simples) ao se cadastrar, ou seu e-mail e um identificador único ao entrar com Google ou Apple.</li>
+      <li><strong>Preferências do usuário:</strong> idioma, esportes/times/jogadores favoritos e último esporte visualizado para personalizar sua experiência e alertas.</li>
+      <li><strong>Notificações push:</strong> se você ativar as notificações, armazenamos um token de dispositivo do Firebase Cloud Messaging (FCM) / APNs para enviar alertas relevantes.</li>
+      <li><strong>Assinaturas:</strong> se você assinar o PinPicks Pro, a cobrança e o status da assinatura são gerenciados pelo Google Play ou pela App Store e pelo RevenueCat. Nunca acessamos nem armazenamos dados do seu cartão de crédito.</li>
+      <li><strong>Dados básicos de uso:</strong> aberturas do app e partidas consultadas de forma agregada para melhorar o serviço.</li>
+      <li><strong>Publicidade:</strong> no plano gratuito, exibimos anúncios via Google AdMob, que pode coletar identificadores do dispositivo conforme suas próprias políticas e suas configurações de privacidade/ATT.</li>
+    </ul>
+
+    <h2>2. Como usamos suas informações</h2>
+    <ul>
+      <li>Para criar, verificar e manter sua conta, fazer login e recuperar sua senha.</li>
+      <li>Para sincronizar seus favoritos e preferências e enviar apenas as notificações ativadas por você.</li>
+      <li>Para gerenciar o acesso ao PinPicks Pro e exibir anúncios no plano gratuito.</li>
+      <li>Para melhorar a estabilidade e a qualidade da análise esportiva. <strong>Não vendemos seus dados pessoais a terceiros.</strong></li>
+    </ul>
+
+    <h2>3. Terceiros com quem compartilhamos dados</h2>
+    <p>Compartilhamos dados limitados apenas com provedores essenciais para o funcionamento do app:</p>
+    <ul>
+      <li><strong>Google (Sign-In, AdMob, Firebase Cloud Messaging):</strong> autenticação, anúncios no plano gratuito e notificações push.</li>
+      <li><strong>Apple (Sign in with Apple e APNs):</strong> autenticação e entrega de notificações em dispositivos iOS.</li>
+      <li><strong>RevenueCat e Google Play / App Store:</strong> gestão e cobrança de assinaturas PinPicks Pro.</li>
+      <li><strong>Brevo:</strong> envio de e-mails transacionais com códigos de verificação de conta e recuperação de senha.</li>
+      <li><strong>Provedores de dados esportivos:</strong> consultamos apenas estatísticas e placares públicos; nenhum dado pessoal seu é enviado a eles.</li>
+    </ul>
+
+    <h2>4. Armazenamento e segurança</h2>
+    <p>As senhas são armazenadas com hash criptográfico. Os dados são hospedados em servidores seguros da Railway com conexões criptografadas HTTPS/TLS. Aplicamos medidas técnicas razoáveis para proteger suas informações.</p>
+
+    <h2>5. Seus direitos e exclusão de conta</h2>
+    <div class="box">
+      Você pode excluir sua conta e todos os seus dados a qualquer momento diretamente no aplicativo em <strong>Perfil &gt; Excluir conta</strong> (exclusão imediata), ou seguindo as instruções na nossa página de <a href="./eliminar-cuenta.html">Exclusão de conta</a> ou escrevendo para <strong>pinpicks.recover@gmail.com</strong>.
+    </div>
+
+    <h2>6. Menores de idade</h2>
+    <p>O PinPicks é uma ferramenta informativa de análise estatística esportiva e não é direcionado a menores de 18 anos. Não coletamos deliberadamente dados de menores dessa idade.</p>
+
+    <h2>7. Alterações nesta política</h2>
+    <p>Podemos atualizar esta política ocasionalmente. As atualizações serão publicadas nesta página com a nova data correspondente.</p>
+
+    <h2>8. Contato</h2>
+    <p>Para dúvidas sobre privacidade ou solicitações de dados, escreva para: <strong>pinpicks.recover@gmail.com</strong></p>
+  </article>
+</main>
+
+<footer>
+  PinPicks &middot; <a href="./eliminar-cuenta.html">Eliminar cuenta / Delete account / Excluir conta</a>
+</footer>
+
+<script>
+function setLang(lang) {
+  if (!['es', 'en', 'pt'].includes(lang)) lang = 'es';
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-lang]').forEach(function(el) {
+    el.classList.toggle('visible', el.getAttribute('data-lang') === lang);
+  });
+  document.querySelectorAll('[data-set-lang]').forEach(function(btn) {
+    btn.classList.toggle('active', btn.getAttribute('data-set-lang') === lang);
+  });
+}
+(function() {
+  var params = new URLSearchParams(window.location.search);
+  var q = (params.get('lang') || '').toLowerCase().slice(0, 2);
+  var nav = (navigator.language || 'es').toLowerCase().slice(0, 2);
+  setLang(['es', 'en', 'pt'].includes(q) ? q : (['es', 'en', 'pt'].includes(nav) ? nav : 'es'));
+})();
+</script>
 </body>
 </html>

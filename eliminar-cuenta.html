@@ -3,46 +3,205 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Eliminar cuenta - PinPicks</title>
+<title>Eliminar cuenta / Delete Account - PinPicks</title>
 <style>
-  body { font-family: -apple-system, Segoe UI, Roboto, Arial, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #222; }
-  h1 { font-size: 26px; }
-  h2 { font-size: 19px; margin-top: 28px; }
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; max-width: 780px; margin: 36px auto; padding: 0 20px 48px; line-height: 1.65; color: #1f2937; background: #ffffff; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e5e7eb; background: #0f172a; }
+    .fecha, footer { color: #94a3b8; }
+    .lang-btn { background: #1e293b; color: #cbd5e1; border-color: #334155; }
+    .lang-btn.active { background: #10b981; color: #052e16; border-color: #10b981; }
+    .caja { background: #1e293b; border-color: #334155; }
+    .nota { background: #292116; border-color: #854d0e; color: #fde68a; }
+    a { color: #34d399; }
+  }
+  header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; padding-bottom: 16px; border-bottom: 1px solid rgba(148,163,184,0.25); }
+  .brand { font-weight: 800; font-size: 20px; letter-spacing: -0.02em; }
+  .brand span { color: #10b981; }
+  .lang-switcher { display: flex; gap: 6px; }
+  .lang-btn { padding: 6px 12px; border-radius: 999px; border: 1px solid #d1d5db; background: #f9fafb; color: #374151; font-size: 13px; font-weight: 600; cursor: pointer; }
+  .lang-btn.active { background: #10b981; color: #ffffff; border-color: #10b981; }
+  h1 { font-size: 26px; margin: 0 0 6px; }
+  h2 { font-size: 18px; margin-top: 28px; }
   p, li { font-size: 15px; }
-  .fecha { color: #666; font-size: 13px; margin-bottom: 30px; }
-  .caja { background: #f4f6f4; border-radius: 10px; padding: 20px; margin: 20px 0; }
+  .fecha { color: #6b7280; font-size: 13px; margin-bottom: 24px; }
+  .caja { background: #f4f7f5; border: 1px solid #e2e8f0; border-radius: 10px; padding: 16px 20px; margin: 16px 0; }
+  .nota { background: #fffbeb; border: 1px solid #fcd34d; color: #78350f; border-radius: 10px; padding: 14px 18px; margin: 16px 0; font-size: 14px; }
+  [data-lang] { display: none; }
+  [data-lang].visible { display: block; }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid rgba(148,163,184,0.25); font-size: 13px; color: #6b7280; }
 </style>
 </head>
 <body>
 
-<h1>Solicitar la eliminación de tu cuenta en PinPicks</h1>
-<p class="fecha">Última actualización: 29 de julio de 2026</p>
+<header>
+  <div class="brand">Pin<span>Picks</span></div>
+  <div class="lang-switcher" role="group" aria-label="Language">
+    <button class="lang-btn" data-set-lang="es" onclick="setLang('es')">ES</button>
+    <button class="lang-btn" data-set-lang="en" onclick="setLang('en')">EN</button>
+    <button class="lang-btn" data-set-lang="pt" onclick="setLang('pt')">PT</button>
+  </div>
+</header>
 
-<p>Si quieres eliminar tu cuenta de PinPicks y los datos asociados, sigue estos pasos:</p>
+<main>
+  <!-- ESPAÑOL -->
+  <article data-lang="es" class="visible">
+    <h1>Eliminar tu cuenta en PinPicks</h1>
+    <p class="fecha">Última actualización: diciembre de 2026</p>
 
-<h2>Cómo solicitarlo</h2>
-<div class="caja">
-  <p>Envía un correo a <strong>macz2691@gmail.com</strong> con el asunto <strong>"Eliminar mi cuenta"</strong>, incluyendo:</p>
-  <ul>
-    <li>El correo electrónico con el que te registraste en la app</li>
-  </ul>
-</div>
+    <p>Puedes eliminar tu cuenta de PinPicks y todos los datos personales asociados de dos maneras:</p>
 
-<p>Procesamos las solicitudes en un plazo máximo de <strong>7 días hábiles</strong>, y te confirmamos por correo cuando se complete.</p>
+    <h2>Opción 1: Directamente desde la app (inmediato)</h2>
+    <div class="caja">
+      <ol>
+        <li>Abre <strong>PinPicks</strong> e inicia sesión en tu cuenta.</li>
+        <li>Ve a la sección <strong>Perfil</strong> (icono superior derecho).</li>
+        <li>Toca <strong>Eliminar cuenta</strong> y confirma la acción.</li>
+      </ol>
+      <p>Tu cuenta y tus datos se borran de forma permanente e inmediata.</p>
+    </div>
 
-<h2>Qué datos se eliminan</h2>
-<ul>
-  <li>Tu correo electrónico y contraseña (cifrada)</li>
-  <li>Tus preferencias (deporte favorito, equipo, jugadores seguidos)</li>
-  <li>Tu lista de partidos favoritos</li>
-  <li>Tu historial de plan (Free/Pro)</li>
-</ul>
+    <h2>Opción 2: Solicitud por correo electrónico</h2>
+    <div class="caja">
+      <p>Si ya no tienes acceso a la app, envía un correo a <strong>pinpicks.recover@gmail.com</strong> con el asunto <strong>"Eliminar mi cuenta"</strong>, indicando:</p>
+      <ul>
+        <li>El correo electrónico con el que te registraste en PinPicks.</li>
+      </ul>
+      <p>Procesamos las solicitudes en un plazo máximo de <strong>7 días hábiles</strong> y te confirmamos por correo al completarse.</p>
+    </div>
 
-<h2>Qué datos se conservan</h2>
-<p>No conservamos ningún dato personal después de procesar la solicitud. Los datos deportivos y estadísticos de la app (partidos, equipos, predicciones) no están vinculados a tu cuenta y no se ven afectados.</p>
+    <div class="nota">
+      <strong>Nota sobre suscripciones PinPicks Pro:</strong> eliminar tu cuenta no cancela automáticamente una suscripción activa en Google Play o App Store. Recuerda cancelarla desde los ajustes de suscripciones de tu tienda.
+    </div>
 
-<h2>Contacto</h2>
-<p>Para cualquier duda sobre este proceso: <strong>macz2691@gmail.com</strong></p>
+    <h2>Qué datos se eliminan</h2>
+    <ul>
+      <li>Tu correo electrónico, nombre (si lo proporcionaste) y contraseña cifrada.</li>
+      <li>Tus preferencias (idioma, deporte favorito, equipos y jugadores seguidos).</li>
+      <li>Tus partidos favoritos y tokens de notificaciones push asociados a tu cuenta.</li>
+      <li>Tu historial de cuenta y plan en nuestros servidores.</li>
+    </ul>
 
+    <h2>Qué datos se conservan</h2>
+    <p>No conservamos datos personales tras la eliminación. Los datos deportivos públicos de la app (partidos, estadísticas y predicciones generales) no están vinculados a tu cuenta.</p>
+
+    <h2>Contacto</h2>
+    <p>Para cualquier consulta: <strong>pinpicks.recover@gmail.com</strong></p>
+  </article>
+
+  <!-- ENGLISH -->
+  <article data-lang="en">
+    <h1>Delete Your PinPicks Account</h1>
+    <p class="fecha">Last updated: December 2026</p>
+
+    <p>You can permanently delete your PinPicks account and all associated personal data in two ways:</p>
+
+    <h2>Option 1: Directly inside the app (immediate)</h2>
+    <div class="caja">
+      <ol>
+        <li>Open <strong>PinPicks</strong> and sign in to your account.</li>
+        <li>Go to <strong>Profile</strong> (top-right icon).</li>
+        <li>Tap <strong>Delete account</strong> and confirm.</li>
+      </ol>
+      <p>Your account and data are permanently deleted immediately.</p>
+    </div>
+
+    <h2>Option 2: Request by email</h2>
+    <div class="caja">
+      <p>If you no longer have access to the app, email <strong>pinpicks.recover@gmail.com</strong> with the subject <strong>"Delete my account"</strong> and include:</p>
+      <ul>
+        <li>The email address registered to your PinPicks account.</li>
+      </ul>
+      <p>Requests are processed within <strong>7 business days</strong>, and we will confirm by email once completed.</p>
+    </div>
+
+    <div class="nota">
+      <strong>Note about PinPicks Pro subscriptions:</strong> deleting your account does not automatically cancel an active Google Play or App Store subscription. Please cancel it in your store's subscription settings.
+    </div>
+
+    <h2>Data deleted</h2>
+    <ul>
+      <li>Your email address, name (if provided), and hashed password.</li>
+      <li>Your preferences (language, favorite sports, teams, and players).</li>
+      <li>Your favorite matches and push notification tokens linked to your account.</li>
+      <li>Your account and plan records on our servers.</li>
+    </ul>
+
+    <h2>Data retained</h2>
+    <p>No personal data is retained after deletion. Public sports data (matches, statistics, and general predictions) is not linked to your account.</p>
+
+    <h2>Contact</h2>
+    <p>Questions? Contact us at: <strong>pinpicks.recover@gmail.com</strong></p>
+  </article>
+
+  <!-- PORTUGUÊS -->
+  <article data-lang="pt">
+    <h1>Excluir sua conta no PinPicks</h1>
+    <p class="fecha">Última atualização: dezembro de 2026</p>
+
+    <p>Você pode excluir permanentemente sua conta do PinPicks e todos os dados pessoais associados de duas formas:</p>
+
+    <h2>Opção 1: Diretamente pelo app (imediato)</h2>
+    <div class="caja">
+      <ol>
+        <li>Abra o <strong>PinPicks</strong> e entre na sua conta.</li>
+        <li>Acesse a seção <strong>Perfil</strong> (ícone superior direito).</li>
+        <li>Toque em <strong>Excluir conta</strong> e confirme a ação.</li>
+      </ol>
+      <p>Sua conta e seus dados são excluídos de forma permanente e imediata.</p>
+    </div>
+
+    <h2>Opção 2: Solicitação por e-mail</h2>
+    <div class="caja">
+      <p>Se você não tiver mais acesso ao app, envie um e-mail para <strong>pinpicks.recover@gmail.com</strong> com o assunto <strong>"Excluir minha conta"</strong>, informando:</p>
+      <ul>
+        <li>O e-mail usado no cadastro do PinPicks.</li>
+      </ul>
+      <p>Processamos as solicitações em até <strong>7 dias úteis</strong> e enviamos confirmação por e-mail ao concluir.</p>
+    </div>
+
+    <div class="nota">
+      <strong>Nota sobre assinaturas PinPicks Pro:</strong> excluir sua conta não cancela automaticamente uma assinatura ativa no Google Play ou na App Store. Lembre-se de cancelá-la nas configurações de assinatura da sua loja.
+    </div>
+
+    <h2>Quais dados são excluídos</h2>
+    <ul>
+      <li>Seu e-mail, nome (se fornecido) e senha criptografada.</li>
+      <li>Suas preferências (idioma, esporte favorito, times e jogadores seguidos).</li>
+      <li>Suas partidas favoritas e tokens de notificações push vinculados à sua conta.</li>
+      <li>Seu registro de conta e plano em nossos servidores.</li>
+    </ul>
+
+    <h2>Quais dados são mantidos</h2>
+    <p>Não mantemos dados pessoais após a exclusão. Os dados esportivos públicos do app (partidas, estatísticas e previsões gerais) não estão vinculados à sua conta.</p>
+
+    <h2>Contato</h2>
+    <p>Em caso de dúvidas: <strong>pinpicks.recover@gmail.com</strong></p>
+  </article>
+</main>
+
+<footer>
+  PinPicks &middot; <a href="./privacy-policy.html">Política de Privacidad / Privacy Policy / Política de Privacidade</a>
+</footer>
+
+<script>
+function setLang(lang) {
+  if (!['es', 'en', 'pt'].includes(lang)) lang = 'es';
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-lang]').forEach(function(el) {
+    el.classList.toggle('visible', el.getAttribute('data-lang') === lang);
+  });
+  document.querySelectorAll('[data-set-lang]').forEach(function(btn) {
+    btn.classList.toggle('active', btn.getAttribute('data-set-lang') === lang);
+  });
+}
+(function() {
+  var params = new URLSearchParams(window.location.search);
+  var q = (params.get('lang') || '').toLowerCase().slice(0, 2);
+  var nav = (navigator.language || 'es').toLowerCase().slice(0, 2);
+  setLang(['es', 'en', 'pt'].includes(q) ? q : (['es', 'en', 'pt'].includes(nav) ? nav : 'es'));
+})();
+</script>
 </body>
 </html>
